@@ -1,0 +1,27 @@
+# Misc
+Connect to remote desktop using RDP during pandemic:
+`alias prdp="xfreerdp /w:1920 /h:1080 /sound:sys:pulse /microphone:sys:pulse /clipboard /d:<domain>  /u:<user> /v:<IP>"`
+
+# Git
+`alias gds="git diff --stat=100,80"`
+`alias gd="git difftool -y -t gvimdiff"`
+`alias gdsc="git diff --cached --stat=100,80"`
+`alias gdc="git difftool --cached -y -t gvimdiff"`
+
+# Code
+Some old c scope aliases.
+`
+alias finds="rm cscope.files; find . -regextype posix-extended -regex '.*[.](c|cpp|h|hpp)' >cscope.files"
+alias cs="finds; rm cscope.*out ; time cscope -R -b -q -k"
+
+#	-path "$PWD/arch/*" ! -path "$PWD/arch/i386*" -prune -o               \
+#	-path "$PWD/include/asm-*" ! -path "$PWD/include/asm-i386*" -prune -o \
+#	-path "$PWD/drivers*" -prune -o                                       \
+alias findk='rm cscope.files; find  $PWD                                                             \
+	-path "$PWD/tmp*" -prune -o                                           \
+	-path "$PWD/Documentation*" -prune -o                                 \
+	-path "$PWD/scripts*" -prune -o                                       \
+        -name "*.[chxsS]" -print                                              \
+        >cscope.files '
+alias csk="findk && rm cscope.*out ; time cscope -R -b -q -k"
+`
