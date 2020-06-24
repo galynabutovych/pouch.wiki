@@ -39,5 +39,6 @@ Read kernel module info if modinfo doesn't work:
 # NW
 - Find out about IB topology
 > `saquery -d`
+> `ibnetdiscover`
 - Capture traffic
 > `ibdump -d <rdma dev> -o d.pcap`
