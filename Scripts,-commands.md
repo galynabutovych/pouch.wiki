@@ -33,12 +33,13 @@ Some old c scope aliases.
 - [Improving Compilation Time of C/C++ Projects](https://interrupt.memfault.com/blog/improving-compilation-times-c-cpp-projects)
 
 # Kernel
-Read kernel module info if modinfo doesn't work:
+- Read kernel module info if modinfo doesn't work:
 > `strings <module> | grep vermagic`
 
 # NW
 - Find out about IB topology
 > `saquery -d`
+
 > `ibnetdiscover`
 - Capture traffic
 > `ibdump -d <rdma dev> -o d.pcap`
