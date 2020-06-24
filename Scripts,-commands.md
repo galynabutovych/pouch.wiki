@@ -1,7 +1,10 @@
 # Misc
-Connect to remote desktop using RDP during pandemic:
-
-`alias prdp="xfreerdp /w:1920 /h:1080 /sound:sys:pulse /microphone:sys:pulse /clipboard /d:<domain>  /u:<user> /v:<IP>"`
+- Connect to remote desktop using RDP during pandemic:
+> `alias prdp="xfreerdp /w:1920 /h:1080 /sound:sys:pulse /microphone:sys:pulse /clipboard /d:<domain>  /u:<user> /v:<IP>"`
+- Mount NFS folder
+> ` mount -o nolock -t nfs <IP>:/vol/<smth> /<dir>`
+- Remount rw
+> `mount -o remount, rw /`
 
 # Git
     `alias gds="git diff --stat=100,80"`
@@ -25,4 +28,16 @@ Some old c scope aliases.
             >cscope.files '
     alias csk="findk && rm cscope.*out ; time cscope -R -b -q -k"
 
+## Precompiled headers
+- [How to Optimize Compilation Times with Precompiled Headers (PCH Files)](https://www.codeproject.com/Articles/1188975/How-to-Optimize-Compilation-Times-with-Precompil)
+- [Improving Compilation Time of C/C++ Projects](https://interrupt.memfault.com/blog/improving-compilation-times-c-cpp-projects)
 
+# Kernel
+Read kernel module info if modinfo doesn't work:
+> `strings <module> | grep vermagic`
+
+# NW
+- Find out about IB topology
+> `saquery -d`
+- Capture traffic
+> `ibdump -d <rdma dev> -o d.pcap`
