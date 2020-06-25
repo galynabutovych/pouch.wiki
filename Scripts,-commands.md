@@ -6,6 +6,8 @@
 - Remount rw
 > `mount -o remount, rw /`
 
+> `cd /; rpm2cpio <rpm>.rpm  | cpio -iuv`
+
 # Git
     `alias gds="git diff --stat=100,80"`
     `alias gd="git difftool -y -t gvimdiff"`
