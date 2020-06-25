@@ -37,6 +37,7 @@ Some old c scope aliases.
 # Kernel
 - Read kernel module info if modinfo doesn't work:
 > `strings <module> | grep vermagic`
+- Serial dev [Serial-HOWTO](https://www.tldp.org/HOWTO/html_single/Serial-HOWTO)
 
 # NW
 - Find out about IB topology
