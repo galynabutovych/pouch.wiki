@@ -42,7 +42,8 @@ Some old c scope aliases.
 # NW
 - Find out about IB topology
 > `saquery -d`
-
 > `ibnetdiscover`
+- Read LIDs on local host
+> cat  /sys/class/infiniband/<rdma name>/ports/1/lid
 - Capture traffic
 > `ibdump -d <rdma dev> -o d.pcap`
