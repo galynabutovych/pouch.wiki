@@ -45,5 +45,6 @@ Some old c scope aliases.
 > `ibnetdiscover`
 - Read LIDs on local host
 > cat  /sys/class/infiniband/<rdma name>/ports/1/lid
+- Other infiniband sysfs: https://www.kernel.org/doc/Documentation/ABI/stable/sysfs-class-infiniband
 - Capture traffic
 > `ibdump -d <rdma dev> -o d.pcap`
