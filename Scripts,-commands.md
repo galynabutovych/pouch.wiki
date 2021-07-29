@@ -14,6 +14,8 @@
     `alias gdsc="git diff --cached --stat=100,80"`
     `alias gdc="git difftool --cached -y -t gvimdiff"`
 
+Clone over ssh with non-standard port `git clone ssh://user@<server>:<port>//<path>.git`
+
 # Code
 Some old c scope aliases.
 
