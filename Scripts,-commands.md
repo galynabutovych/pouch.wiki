@@ -8,6 +8,12 @@
 
 > `cd /; rpm2cpio <rpm>.rpm  | cpio -iuv`
 
+## 2fa
+go mod edit -replace="rsc.io/2fa=github.com/rsc/2fa"
+go install rsc.io/2fa@latest
+~/go/bin/2fa -add github
+~/go/bin/2fa [github]
+
 # Git
     `alias gds="git diff --stat=100,80"`
     `alias gd="git difftool -y -t gvimdiff"`
