@@ -5,7 +5,6 @@ Reguires VMD TopoTools and PBCTools plugins.
 [https://www.ks.uiuc.edu/Research/vmd/plugins/topotools/](https://www.ks.uiuc.edu/Research/vmd/plugins/topotools/)
 [https://www.ks.uiuc.edu/Research/vmd/plugins/pbctools/](https://www.ks.uiuc.edu/Research/vmd/plugins/pbctools/)
 
-
 1. Open vmd.
 
 2. In vmd console load lammps data file to get topology information:
@@ -19,6 +18,9 @@ VMD main window will now show the contents as a molecule and a file name.
 5. If bonds drawing is distorted by periodic boundary conditions: for all frames join remains of a broken molecule to the side of the box.
 `pbc join connected -all`
 
+![A distorted drawing](https://user-images.githubusercontent.com/4228641/234215056-90af3d9c-c946-428d-8941-e03702561cdc.png)
+
+
 6. (Optionally) Draw the bounding box.
 `pbc box `
 
@@ -26,3 +28,5 @@ VMD main window will now show the contents as a molecule and a file name.
 `topo guessatom element mass`
 
 8. In Representations choose drawing methods: Bonds, Licorice or CPK.
+
+![image](https://user-images.githubusercontent.com/4228641/234214024-8e13c631-9659-4c24-865b-9bb21e0e7423.png)
