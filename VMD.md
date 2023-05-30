@@ -30,3 +30,9 @@ VMD main window will now show the contents as a molecule and a file name.
 8. In Representations choose drawing methods: Bonds, Licorice or CPK.
 
 ![image](https://user-images.githubusercontent.com/4228641/234214024-8e13c631-9659-4c24-865b-9bb21e0e7423.png)
+
+
+
+# Custom unusual selection in VMD from MDAnalysis
+
+https://docs.mdanalysis.org/stable/documentation_pages/selections_modules.html#single-atomgroup 
