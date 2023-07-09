@@ -8,6 +8,9 @@
 
 > `cd /; rpm2cpio <rpm>.rpm  | cpio -iuv`
 
+- If packman is in a deadlock with deps:
+`sudo pacman -S --asdeps`
+
 ## 2fa
 `go mod edit -replace="rsc.io/2fa=github.com/rsc/2fa"`
 
