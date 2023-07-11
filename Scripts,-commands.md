@@ -11,6 +11,12 @@
 - If packman is in a deadlock with deps:
 `sudo pacman -S --asdeps`
 
+- Get last N Megabytes from the end of a file
+```bash
+tail -c 10m dump.lammpstrj > file
+```
+
+
 ## 2fa
 `go mod edit -replace="rsc.io/2fa=github.com/rsc/2fa"`
 
