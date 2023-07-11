@@ -16,7 +16,7 @@ List force fields
 obminimize
 ```
 Example: optimize some molecule(s) in water at room temperature
-
+(take 1 molecule, put an ion very close to some atoms at the center, it moves it further away)
 ```bash
 obabel inp.mol2 --minimize --sd --ff Ghemical --steps 200000 --noh --newton --freq 1 --epsilon 80 --rele 20 -cut --rvdw 10 --crit 1e-7 --log -O out.mol2
 ```
@@ -24,3 +24,9 @@ Generate a conformer
 ```bash
 obconformer 250 100 inp.sdf > out.sdf
 ```
+
+# Generate Gaussian input in Avogadro
+On the toolbar: Input > Gaussian
+
+Freq, also equilibrium geometry
+![image](https://github.com/galynabutovych/pouch/assets/4228641/b9d1056b-8504-4fea-99b6-32bc27b16475)
