@@ -18,7 +18,7 @@ obminimize
 Example: optimize some molecule(s) in water at room temperature
 
 ```bash
-obabel inp.mol2 --minimize --sd --ff Ghemical --steps 200000 --noh --freq 1 --epsilon 80 --rele 20 -cut --rvdw 10 --crit 1e-7 --log -O out.mol2
+obabel inp.mol2 --minimize --sd --ff Ghemical --steps 200000 --noh --newton --freq 1 --epsilon 80 --rele 20 -cut --rvdw 10 --crit 1e-7 --log -O out.mol2
 ```
 Generate a conformer
 ```bash
