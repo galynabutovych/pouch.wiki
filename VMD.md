@@ -17,6 +17,10 @@ VMD main window will now show the contents as a molecule and a file name.
 
 5. If bonds drawing is distorted by periodic boundary conditions: for all frames join remains of a broken molecule to the side of the box.
 `pbc join connected -all`
+Better:
+```
+pbc join fragment -bondlist -all
+```
 
 ![A distorted drawing](https://user-images.githubusercontent.com/4228641/234215056-90af3d9c-c946-428d-8941-e03702561cdc.png)
 
