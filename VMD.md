@@ -50,7 +50,7 @@ foreach pos [$sel get {x y z}] q [$sel get charge] {
   draw text $pos $txt
 }
 ```
-
+Using labels:
 ```
 set sel [atomselect top "residue 0"]
 set i 0
@@ -67,6 +67,33 @@ label textformat Atoms $i %q
 ? }
 
 ```
+Label text formats:
+```
+// '%a' atom name 
+// '%d' resid 
+// '%i' atom index (0-based) 
+// '%1i' atom index (1-based) 
+// '%e' atomic element 
+// '%b' beta 
+// '%c' chain 
+// '%C' conformation 
+// '%f' user-applied force 
+// '%F' current trajectory frame 
+// '%m' mass 
+// '%n' molecule index 
+// '%N' molecule name 
+// '%o' occupancy 
+// '%p' atom periodic element number 
+// '%q' atom charge 
+// '%R' resname in upper-case 
+// '%1R' 1-char resname in upper-case 
+// '%r' resname in camel case 
+// '%s' segname 
+// '%t' atom type 
+// '%T' physical time 
+// '%x', '%y', '%z' 
+ ```
+
 (lassign [$sel get {x y z}] coord)
 
 [draw command](https://www.ks.uiuc.edu/Research/vmd/current/ug/node127.html)
