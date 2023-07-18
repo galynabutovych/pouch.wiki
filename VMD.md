@@ -50,8 +50,28 @@ foreach pos [$sel get {x y z}] q [$sel get charge] {
   draw text $pos $txt
 }
 ```
+
+```
+set sel [atomselect top "residue 0"]
+set i 0
+set mid [$sel molid]
+foreach aid [$sel get index] {
+? label add Atoms [$sel molid]/$aid
+label textformat Atoms $i %q
+incr i
+? }
+
+set i 0
+vmd > foreach aid [$sel get index] {
+label textformat Atoms $i %q
+? }
+
+```
 (lassign [$sel get {x y z}] coord)
 
 [draw command](https://www.ks.uiuc.edu/Research/vmd/current/ug/node127.html)
 
 [graphics command](https://www.ks.uiuc.edu/Research/vmd/vmd-1.9.1/ug/node128.html)
+
+
+[useful VMD scripts](https://www.ks.uiuc.edu/Research/vmd/vmd-1.7.1/ug/node182.html)
