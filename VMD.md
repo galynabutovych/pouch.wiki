@@ -40,3 +40,18 @@ pbc join fragment -bondlist -all
 # Custom unusual selection in VMD from MDAnalysis
 
 https://docs.mdanalysis.org/stable/documentation_pages/selections_modules.html#single-atomgroup 
+
+# Visualize charges
+```
+set sel [atomselect top "residue 0"]
+set offset {0.5 0.5 0.5}
+foreach pos [$sel get {x y z}] q [$sel get charge] {
+  set txt "  $q"
+  draw text $pos $txt
+}
+```
+(lassign [$sel get {x y z}] coord)
+
+[draw command](https://www.ks.uiuc.edu/Research/vmd/current/ug/node127.html)
+
+[graphics command](https://www.ks.uiuc.edu/Research/vmd/vmd-1.9.1/ug/node128.html)
