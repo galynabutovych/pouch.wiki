@@ -7,6 +7,16 @@ obabel --gen3D -:"C(CN(CC(=O)O)CC(=O)[O-])N(CC(=O)O)CC(=O)[O-]" -O edta2-.sdf
 ```
 (delete odd bonds and change bond count if needed)
 
+# moltemplate
+
+```
+ltemplify.py -name "EDTA2-" ligpargen_edta2-.data > edta2-.lt
+```
+
+```
+moltemplate.sh  -atomstyle "full" system.lt
+```
+
 # Optimize geometry with obabel
 List obabel minimize options
 ```bash
