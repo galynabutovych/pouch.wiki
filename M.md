@@ -3,6 +3,7 @@
 obabel inp.xyz -O put.mol2
 obabel  cl-.sdf -O cl-.lmpdat
 obabel -isdf 'cl-.sdf'  -osmi
+obabel --gen3D -:"C(CN(CC(=O)O)CC(=O)[O-])N(CC(=O)O)CC(=O)[O-]" -O edta2-.sdf
 ```
 (delete odd bonds and change bond count if needed)
 
