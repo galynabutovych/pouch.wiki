@@ -102,3 +102,5 @@ Label text formats:
 
 
 [useful VMD scripts](https://www.ks.uiuc.edu/Research/vmd/vmd-1.7.1/ug/node182.html)
+
+[VMD tutorial](https://www.ks.uiuc.edu/Training/Tutorials/science/membrane/mem-tutorial.pdf)
