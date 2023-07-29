@@ -4,7 +4,27 @@ Calculate RMSD between 2 similar molecules:
 obrms -m m1.xyz em2.xyz
 ```
 
-Or python lib (TODO)
+Or python lib
+```bash
+python -m spyrmsd -m -n --hydrogens 1.xyz 2.xyz
+
+python -m spyrmsd -h
+usage: python -m spyrmsd [-h] [-m] [-c] [--hydrogens] [-n] reference molecules [molecules ...]
+
+Symmetry-corrected RMSD calculations in Python.
+
+positional arguments:
+  reference       Reference file
+  molecules       Input file(s)
+
+options:
+  -h, --help      show this help message and exit
+  -m, --minimize  Minimize (fit)
+  -c, --center    Center molecules at origin
+  --hydrogens     Keep hydrogen atoms
+  -n, --nosymm    No graph isomorphism
+
+```
 ```python
 from spyrmsd import rmsd
 ```
