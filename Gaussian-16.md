@@ -17,3 +17,16 @@ avogadro <full path to the .g16 file>
 avogadro `readlink -f f.g16`
 ```
 Generate input: Input->Gaussian
+
+# Checkpoint
+In .com file to let it make a checkpoint file
+```
+%Chk=name.chk
+```
+Convert .chk file into fchk
+```
+formchk -3 edtahg.chk edtahg.fchk
+```
+
+# HOMO, LUMO
+[HOMO, LUMO](https://answers.illinois.edu/scs/page.php?id=103204)
