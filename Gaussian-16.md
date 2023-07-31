@@ -16,3 +16,4 @@ readlink -f f.g16
 avogadro <full path to the .g16 file>
 avogadro `readlink -f f.g16`
 ```
+Generate input: Input->Gaussian
