@@ -14,4 +14,5 @@ Open the log file in Avogadro:
 mv f.log f.g16
 readlink -f f.g16
 avogadro <full path to the .g16 file>
+avogadro `readlink -f f.g16`
 ```
