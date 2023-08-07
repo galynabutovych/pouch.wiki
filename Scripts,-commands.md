@@ -11,6 +11,9 @@
 - If packman is in a deadlock with deps:
 `sudo pacman -S --asdeps`
 
+- grep a dot
+`grep -r 0[.]1 *`
+
 - Get last N Megabytes from the end of a file
 ```bash
 tail -c 10m dump.lammpstrj > file
