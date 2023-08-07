@@ -54,3 +54,8 @@ On the toolbar: Input > Gaussian
 
 Freq, also equilibrium geometry
 ![image](https://github.com/galynabutovych/pouch/assets/4228641/b9d1056b-8504-4fea-99b6-32bc27b16475)
+
+# ASE
+[ASE traj](https://wiki.fysik.dtu.dk/ase/tips.html)
+
+[ASE and LAMMPS compiled with python interface](https://wiki.fysik.dtu.dk/ase/ase/calculators/lammps.html)
