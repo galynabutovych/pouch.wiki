@@ -7,6 +7,19 @@ obabel --gen3D -:"C(CN(CC(=O)O)CC(=O)[O-])N(CC(=O)O)CC(=O)[O-]" -O edta2-.sdf
 ```
 (delete odd bonds and change bond count if needed)
 
+# Print open babel supported formats
+```bash
+obabel -L formats
+```
+
+# Take last coordinates from Gaussian log file, make the next Gaussian input file from the log file
+
+the same precisions as in the log file, works after both successful and failed runs.
+```bash
+obabel -ig16 g.log -O c.txyz
+obabel -ig16 g.log -Onext.com
+```
+
 # moltemplate
 
 ```
