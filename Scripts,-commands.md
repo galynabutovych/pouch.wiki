@@ -11,6 +11,9 @@
 - If packman is in a deadlock with deps:
 `sudo pacman -S --asdeps`
 
+- Find out which package a file belongs to
+`pacman -Qo /usr/share/libreoffice/`
+
 - grep a dot
 `grep -r 0[.]1 *`
 
