@@ -30,3 +30,16 @@ formchk -3 edtahg.chk edtahg.fchk
 
 # HOMO, LUMO
 [HOMO, LUMO](https://answers.illinois.edu/scs/page.php?id=103204)
+
+# Analyze Gaussian results
+Apart from GaussView, open babel can also generate some useful information:
+* Visualize partial charges in pymol after taking them from the log file (mol2 format stores charge information):
+```bash
+obabel -ig16 f.log -Of.mol2
+pymol f.mol2
+```
+* Generate text reports with total, partial charges, atom indices, interatomic distances, bonds, angles:
+```bash
+obabel -ig16 f.log -Of.report
+obabel -ig16 f.log -Of.molreport
+```
