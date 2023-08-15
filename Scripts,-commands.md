@@ -15,7 +15,14 @@
 `pacman -Qo /usr/share/libreoffice/`
 
 - grep a dot
-`grep -r 0[.]1 *`
+```bash
+grep -r 0[.]1 *
+```
+
+- find files and send to vim
+```bash
+find . -name "*.txt" | xargs vim -p
+```
 
 - Get last N Megabytes from the end of a file
 ```bash
