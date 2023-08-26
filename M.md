@@ -4,6 +4,7 @@ obabel inp.xyz -O put.mol2
 obabel  cl-.sdf -O cl-.lmpdat
 obabel -isdf 'cl-.sdf'  -osmi
 obabel --gen3D -:"C(CN(CC(=O)O)CC(=O)[O-])N(CC(=O)O)CC(=O)[O-]" -O edta2-.sdf
+obabel inp.xyz -Ooutput.mol2 --partialcharges fromfile ch.txt # convert and use custom partial charges
 ```
 (delete odd bonds and change bond count if needed)
 
