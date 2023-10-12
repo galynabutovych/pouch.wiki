@@ -8,6 +8,10 @@ Partial opt [blog](https://kyrylch.uk/?p=65) [blog](https://joaquinbarroso.com/2
 
 [DFT](https://gaussian.com/dft/)
 
+```bash
+obabel -ipdb f.pdb -Of.com
+```
+
 # Avogadro
 Open the log file in Avogadro:
 ```bash
