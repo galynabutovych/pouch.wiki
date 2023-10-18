@@ -74,3 +74,7 @@ watermodel spce
 ***
 
 For bonded parameters with metal ions can look at MCPB.py (https://ambermd.org/tutorials/advanced/tutorial20/).
+
+# Water
+
+frcmod.spce [AMBER man](https://ambermd.org/doc12/Amber23.pdf)
