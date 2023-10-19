@@ -22,6 +22,11 @@ atomtype -p gaff2 -a 1 -f mol2 -i file.mol2 -o file.ac
 
 The last column in file.ac - atom types, according to doi/10.1002/jcc.20035.
 
+Or with charge calculation [example from Internet](https://docs.bioexcel.eu/2020_06_09_online_ambertools4cp2k/04-parameters/index.html):
+```bash
+parmchk2 -i GWS.mol2 -f mol2 -o GWS.frcmod -s gaff2
+```
+
 # Get Lennard-Jones parameters for metal ions in water solution
 The parameters depend on water model.
 Here are ready parameters per ion and water model: [AmberModels_ions](https://ambermd.org/AmberModels_ions.php)
