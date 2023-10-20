@@ -14,6 +14,12 @@
 - Find out which package a file belongs to
 `pacman -Qo /usr/share/libreoffice/`
 
+- Video
+```bash
+mkvmerge --split size:20m f.mkv -o fp.mkv 
+ffmpeg -i v.mkv -codec copy v.avi
+```
+
 - grep a dot
 ```bash
 grep -r 0[.]1 *
