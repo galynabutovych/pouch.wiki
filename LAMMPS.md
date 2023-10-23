@@ -13,3 +13,9 @@ https://www.researchgate.net/post/Bond-atoms-missing-on-proc-0-at-step-65-and-Ou
 https://www.researchgate.net/post/Bond-atoms-missing-on-proc-0-at-step-65-and-Out-of-range-atoms-cannot-compute-pppm
 
 [LAMMPS howto](https://bioweb.pasteur.fr/docs/modules/lammps/19Sep13/Section_howto.html#howto_9)
+
+```bash
+delete_atoms overlap 0.1 all all mol yes
+reset_timestep 0
+hermo_modify lost warn
+```
