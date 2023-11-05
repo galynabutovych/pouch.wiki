@@ -26,3 +26,5 @@ The charge values computed by R.E.D. can be used not only by one force field, bu
 ```
 
 [APPROACH COMPATIBLE WITH OPLS](https://upjv.q4md-forcefieldtools.org/Tutorial/Tutorial-4-demo6.pdf) 10.1002/(SICI)1096-987X(19990415)20%3A5<483%3A%3AAID-JCC2>3.0.CO%3B2-4
+
+[RESP-O1 - for OPLS, available only on their server, not in the local version](https://upjv.q4md-forcefieldtools.org/REDServer-Development/Documentation/Charge-models.php)
