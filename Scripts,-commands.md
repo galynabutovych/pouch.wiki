@@ -88,3 +88,12 @@ Some old c scope aliases.
 - Other infiniband sysfs: https://www.kernel.org/doc/Documentation/ABI/stable/sysfs-class-infiniband
 - Capture traffic
 > `ibdump -d <rdma dev> -o d.pcap`
+
+# ssh
+Use proxy:
+```bash
+ssh -oHostKeyAlgorithms=+ssh-dss -J user1@proxy:port user2@host
+```
+```bash
+scp -oHostKeyAlgorithms=+ssh-dss -J user1@proxy:port user2@host://file .
+```
