@@ -112,3 +112,8 @@ File -> Save Coordinates
 ```bash
 measure bond {77 88} frame all
 ```
+
+# Show atoms around another atom(s)
+```bash
+(type 907 or type 908) and within 3 of element Hg
+```
