@@ -24,6 +24,10 @@ ffmpeg -i v.mkv -codec copy v.avi
 ```bash
 grep -r 0[.]1 *
 ```
+- avg over a column in a text file
+```bash
+awk '{s+=$1} END {printf "%.0f\n", s/(NR-1)}' f.txt
+```
 
 - find files and send to vim
 ```bash
