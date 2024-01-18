@@ -6,6 +6,9 @@
 - Remount rw
 > `mount -o remount, rw /`
 
+- Increase volume on Linux
+> pavucontrol
+
 > `cd /; rpm2cpio <rpm>.rpm  | cpio -iuv`
 
 - If packman is in a deadlock with deps:
