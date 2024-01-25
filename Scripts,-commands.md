@@ -9,6 +9,9 @@
 - Increase volume on Linux
 > pavucontrol
 
+- Convert eps to svg
+> inkscape file.eps -o file.svg
+
 > `cd /; rpm2cpio <rpm>.rpm  | cpio -iuv`
 
 - If packman is in a deadlock with deps:
