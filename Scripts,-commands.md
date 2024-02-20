@@ -9,6 +9,9 @@
 - Increase volume on Linux
 > pavucontrol
 
+- Enter BIOS after reboot without playing on a keyboard:
+> sudo bootctl reboot-to-firmware yes
+
 - Convert eps to svg
 > inkscape file.eps -o file.svg
 
