@@ -11,5 +11,5 @@ obabel -L confab
 obabel -L conformers
 ...
 ```
-4. Copy the coordinates of the needed generated conformation and put them to the Atoms section of system.data instead of the old coordinates. [Save the needed conformation to a file.](https://github.com/galynabutovych/pouch/wiki/pymol#take-single-molecule-to-a-file-from-multi-molecule-pdb).
+4. View the conformations in pymol: on the right-hand-side de-select "all" and select the conformations one by one. Copy the coordinates of the needed generated conformation and put them to the Atoms section of system.data instead of the old coordinates. [Save the needed conformation to a file.](https://github.com/galynabutovych/pouch/wiki/pymol#take-single-molecule-to-a-file-from-multi-molecule-pdb).
 Note: vmd, openbabel, and pymol seem not to reorder the atoms, but the order should be checked.
