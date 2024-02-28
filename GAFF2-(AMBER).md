@@ -1,3 +1,8 @@
+# Install conda
+```bash
+https://docs.anaconda.com/free/miniconda/
+```
+
 # Install Amber tools:
 ```bash
 #https://ambermd.org/GetAmber.php#ambertools
