@@ -29,6 +29,7 @@ The last column in file.ac - atom types, according to doi/10.1002/jcc.20035.
 
 Or with charge calculation [example from Internet](https://docs.bioexcel.eu/2020_06_09_online_ambertools4cp2k/04-parameters/index.html):
 ```bash
+antechamber -i i.mol2 -fi mol2 -o o.mol2 -fo mol2 -c bcc -nc 0 -rn NAME -at gaff2
 parmchk2 -i GWS.mol2 -f mol2 -o GWS.frcmod -s gaff2
 ```
 
