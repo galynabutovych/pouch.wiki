@@ -16,4 +16,6 @@ File -> Export molecule -> Multi file (Original atom order, One file per obj, St
 ###
 Zoom: right mouse button and move the view
 
+Translate: Ctrl+move with left mouse button
+
 Labels: L -> other properties -> text type
