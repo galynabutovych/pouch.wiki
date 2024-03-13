@@ -12,3 +12,8 @@ Mol toolbar: Color - by rep - spheres - select color name
 ### Take single molecule to a file from multi-molecule pdb:
 
 File -> Export molecule -> Multi file (Original atom order, One file per obj, State: current) -> Save
+
+###
+Zoom: right mouse button and move the view
+
+Labels: L -> other properties -> text type
