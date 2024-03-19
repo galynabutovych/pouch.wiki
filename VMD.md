@@ -94,11 +94,17 @@ Label text formats:
 // '%x', '%y', '%z' 
  ```
 
+
 (lassign [$sel get {x y z}] coord)
 
 [draw command](https://www.ks.uiuc.edu/Research/vmd/current/ug/node127.html)
 
 [graphics command](https://www.ks.uiuc.edu/Research/vmd/vmd-1.9.1/ug/node128.html)
+
+```bash
+draw sphere { 0 0 0 } radius 11
+draw text [measure center atomselect46996 ] 'C'
+```
 
 
 [useful VMD scripts](https://www.ks.uiuc.edu/Research/vmd/vmd-1.7.1/ug/node182.html)
