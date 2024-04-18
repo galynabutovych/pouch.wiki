@@ -29,6 +29,9 @@ mkvmerge --split size:20m f.mkv -o fp.mkv
 ffmpeg -i v.mkv -codec copy v.avi
 ```
 
+```bash
+grep -ow 'COMPND' me.pdb | wc -l
+```
 - grep a dot
 ```bash
 grep -r 0[.]1 *
