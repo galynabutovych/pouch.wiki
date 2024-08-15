@@ -9,6 +9,9 @@
 - Increase volume on Linux
 > pavucontrol
 
+- Copy to multiple folders
+> echo "folder1 folder2" | xargs -n 1 cp -v file
+
 - Enter BIOS after reboot without playing on a keyboard:
 > sudo bootctl reboot-to-firmware yes
 
