@@ -18,6 +18,9 @@
 - Convert eps to svg
 > inkscape file.eps -o file.svg
 
+- Convert dvi to png
+> mogrify -format png -density 900 -colorspace sRGB -background transparent -resize 800x700  -gravity center  file.dvi
+
 > `cd /; rpm2cpio <rpm>.rpm  | cpio -iuv`
 
 - If packman is in a deadlock with deps:
