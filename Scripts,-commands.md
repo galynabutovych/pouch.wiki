@@ -119,3 +119,12 @@ ssh -oHostKeyAlgorithms=+ssh-dss -J user1@proxy:port user2@host
 ```bash
 scp -oHostKeyAlgorithms=+ssh-dss -J user1@proxy:port user2@host://file .
 ```
+
+# mount my temperamental usb drive
+```
+sudo apt install ntfs-3g pmount
+(a letter instead of *)
+sudo ntfsfix /dev/sd*1
+pmount  /dev/sd*1
+```
+
