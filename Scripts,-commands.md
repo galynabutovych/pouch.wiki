@@ -128,3 +128,7 @@ sudo ntfsfix /dev/sd*1
 pmount  /dev/sd*1
 ```
 
+# increase volume
+```
+pactl -- set-sink-volume @DEFAULT_SINK@ +10%
+```
